@@ -13,6 +13,10 @@ This should print a version number, so you’ll see something like this `v6.10.1
 `npm install -g`  
 Install the dependencies in the local node_modules folder.  
 `-g` it installs the current package context (ie, the current working directory) as a global package.  
+## Test npm on your command prompt
+`npm -v`
+This should print a version number, so you’ll see something like this `4.4.4`  
+To update npm run this command `npm update -g`  
 # Angular - CLI
 The Angular CLI is a tool to initialize, develop, scaffold and maintain Angular applications  
 #### install  
