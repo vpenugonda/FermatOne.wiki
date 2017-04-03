@@ -25,4 +25,10 @@ Generating and serving an Angular project via a development server Create and ru
 `ng new my-project`  
 `cd new-project`  
 `ng serve`  
-Navigate to <http://localhost:4200/> The app will automatically reload if you change any of the source files.
+Navigate to <http://localhost:4200/> The app will automatically reload if you change any of the source files.  
+### Running unit tests
+`ng test`
+Tests will execute after a build is executed via Karma, and it will automatically watch your files for changes.  
+### Running end-to-end tests  
+`ng e2e`  
+Before running the tests make sure you are serving the app via ng serve. End-to-end tests are run via Protractor.  
