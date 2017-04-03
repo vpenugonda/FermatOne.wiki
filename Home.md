@@ -1,1 +1,1 @@
-Welcome to the FermatOne wiki!
+Welcome to the FermatOne - An Angular CLI-Based application wiki!
