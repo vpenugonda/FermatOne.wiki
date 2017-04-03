@@ -1,0 +1,3 @@
+# The Company
+
+ About Us: [Fermat Capital Management, LLC](https://www.fcm.com) Founded in 2001, seeks attractive fixed income returns by focusing on new asset classes that offer potentially superior risk premiums. With US$5bn in assets under management, we provide investment management services for clients including pension funds, sovereign wealth funds, endowments, charitable and philanthropic foundations, insurers, family offices and private investors. Our clients come from every continent. Our team has deep expertise in insurance, banking and capital markets. Fermat partners have served as advisors to government bodies and national regulators. We manage portfolios in several strategies including insurance-linked securities and trade finance.
